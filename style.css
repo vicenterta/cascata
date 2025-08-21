@@ -1,0 +1,15 @@
+h1 {
+    color: blue;
+    text-align: center;
+}
+.tema1 h2 {
+    color: brown;
+    font-size: 30px;
+}
+.tema1 h3 {
+    color: cadetblue;
+    font-size: 25px;
+}
+.tema1 span{
+    color: crimson;
+}

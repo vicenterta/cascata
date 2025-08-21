@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+     
+    
+
+
+<div class="tema1">
+<h1>CASCATA, ESPECIFICIDADE, COMBINADORES</h1>
+
+<h2>Cascata</h2>
+
+    <h3>Como funciona a regra da cascata no CSS?</h3>
+     <p>Quando a propriedade é igual, mas a final se destaca</p>
+
+<h2>Especificidade</h2>
+<h3>O que é especificidade?</h3>
+<p>É a “força/peso” de cada seletor, o que tem mais ponto prevalece</p>
+<h3>Diferença entre a especificidade do seletor pela tag, seletor pela classe e seletor pelo id</h3>
+<ul>
+    <li> <span>Seletor pela tag:</span> peso mais fraco (0,0,1)</li>
+    <li><span>Seletor pela classe:</span> peso médio. (0,1,0)</li>
+    <li><span>Seletor pelo id:</span> mais forte/específico (1,0,0)</li>
+
+</ul>
+<h3>Combinação de seletores</h3>
+
+<ul>
+    <li>.primeiro h1 → pega todo h1 dentro de .primeiro (não importa a profundidade).</li>
+    <li>.primeira > h1 → pega só o h1 que for filho direto de .primeira.</li>
+    <li>.primeira > h1 → pega só o h1 que for filho direto de .primeira.</li>
+</ul>
+<h3>Pseudo-classes</h3>
+<p>Especificam uma condição de um elemento HTML.</p>
+
+<ul>
+    <li>:first-child → o primeiro filho do pai.</li>
+    <li>:last-child → o último filho do pai.</li>
+    <li>:nth-child(n) → escolhe pela posição (1º, 2º, 3º...).</li>
+    <li>:nth-of-type(n) → também escolhe pela posição .</li>
+
+    <h4>Os pontos seriam:</h4>
+    <p> 10 (classe) + 1 (elemento) + 10 (pseudo-classes) = 21   </p>
+</ul>
+</div>
+
+<div class="tema2">
+<h1>BOX MODEL e DISPLAY</h1>
+ <h2>Diferença entre display: inline e display: block</h2>
+ <h3>Display:block</h3>
+ <ol>
+    <li>Ocupa toda o espaço disponível</li>
+    <li>Aceita largura (width), altura (height), margin e padding.</li>
+ </ol>
+<h3>Display:inline</h3>
+<ol>
+    <li>Ocupa apenas o espaço do conteúdo, o que precisa.</li>
+    <li>Agrupado um ao lado do outro</li>
+    <li>NÃO aceita width e height</li>
+</ol>
+
+<h2>Quais elementos são por padrão display inline e quais são display block?</h2>
+
+<h3>display block:</h3>
+<p class="block"> < div >, < p >, < h1 > ... <h6>, < section >, < header >, < nav > ... </p>
+
+    <h3>display inline:</h3>
+    <p class="inline"> < span >, < a >, < strong >, < img > </p>
+
+    <h2>Propriedades margin, padding e border</h2>
+    <ul>
+        <li>margin → espaço externo do elemento (fora do conteúdo).</li>
+        <li>padding → espaço interno, entre o conteúdo e a borda.</li>
+        <li>border → a borda em volta do elemento.</li>
+    </ul>
+</div>
+<div class="shorthand">
+    <h2>Shorthand e exemplos</h2>
+    <p> 1 valor → aplica em todos os lados</p>
+    <p class="valor1">margin: 10px</p>
+
+    <p>2 valores → aplica na vertical e horizontal</p>
+    <p class="valor2">margin: 10px 20px</p>
+
+    <p>3 valores → aplica em baixo, em cima e laterais</p>
+    <p class="valor3">margin: 10px 20px 30px</p>
+
+    <p>4 valores → aplica em todos os lados (no sentido horário)</p>
+    <p class="valor4">margin: 10px 20px 30px 40px;</p>
+
+</div>
+<div>
+    <h2>Sufixos</h2>
+    <ul>
+        <li>top → parte de cima</li>
+        <li>bottom → parte de baixo</li>
+        <li>left → esquerda</li>
+        <li>right → direita</li>
+        <li>block → em cima e em baixo</li>
+        <li>inline → laterais(left/right)</li>
+    </ul>
+
+    <h2>box-sizing: border-box</h2>
+    <p>Define a altura e largura da caixa toda, não apenas o conteúdo</p>
+</div>
+
+</body>
+</html>
