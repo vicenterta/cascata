@@ -4,16 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Site informativo</title>
 </head>
 <body>
      
+    <header id="header">
+<h1>CASCATA, ESPECIFICIDADE, COMBINADORES</h1>
+
+<p>Navegue por tema:</p>
+<nav>
+    <a href="#cascata">Cascata</a>
+    <a href="#especificidade">Especificidade</a>
+    <a href="#combinaçao">Combinação de seletores</a>
+    <a href="#diferença">Diferença entre display: inline e display: block</a>
+    <a href="#elementos por padrao"> Elementos que por padrão são display inline e display block</a>
+    <a href="#margin,padding e border">Margin,padding e border</a>
+    <a href="#shorthand">Shorthand</a>
+    <a href="#Sufixos">Sufixos</a>
+    <a href="#box-sizing">Box-sizing: border-box</a>
+</nav>
+
+    </header>
+
+
+<main>
     
-
-
 <div class="tema1">
 
-<h1>CASCATA, ESPECIFICIDADE, COMBINADORES</h1>
+
 <section id="cascata">
     <h2>Cascata</h2>
 
@@ -35,13 +53,13 @@
 </ul>
 </section>
 
-<section id="combinaçao de seletores">
+<section id="combinaçao">
     <h2>Combinação de seletores</h2>
 
 <ul>
     <li>.primeiro h1 → pega todo h1 dentro de .primeiro (não importa a profundidade).</li>
     <li>.primeira > h1 → pega só o h1 que for filho direto de .primeira.</li>
-    <li>.primeira > h1 → pega só o h1 que for filho direto de .primeira.</li>
+    <li>.primeira + h1 → pega só o h1 que estiver antes de .primeira (estiliza os dois).</li>
 </ul>
 <h3>Pseudo-classes</h3>
 <p>Especificam uma condição de um elemento HTML.</p>
@@ -53,13 +71,14 @@
     <li>:nth-of-type(n) → também escolhe pela posição .</li>
 
     <h4>Os pontos seriam:</h4>
-    <p> 10 (classe) + 1 (elemento) + 10 (pseudo-classes) = 21   </p>
+    <p> <span>10 (classe) + 1 (elemento) + 10 (pseudo-classes) = 21</span> </p>
 </ul>
 </section>
 
 </div>
 
 <div class="tema2">
+
 <h1>BOX MODEL e DISPLAY</h1>
 <section id="diferença">
     <h2>Diferença entre display: inline e display: block</h2>
@@ -79,19 +98,19 @@
 <section id="elementos por padrao">
     <h2>Quais elementos são por padrão display inline e quais são display block?</h2>
 
-<h3>display block:</h3>
-<p class="block"> < div >, < p >, < h1 > ... <h6>, < section >, < header >, < nav > ... </p>
+<h3>Display block:</h3>
+<p class="block"> < div >, < p >, < h1 > ... < h6 >, < section >, < header >, < nav > ... </p>
 
-    <h3>display inline:</h3>
+    <h3>Display inline:</h3>
     <p class="inline"> < span >, < a >, < strong >, < img > </p>
 </section>
 
 <section id="margin,padding e border">
     <h2>Propriedades margin, padding e border</h2>
     <ul>
-        <li>margin → espaço externo do elemento (fora do conteúdo).</li>
-        <li>padding → espaço interno, entre o conteúdo e a borda.</li>
-        <li>border → a borda em volta do elemento.</li>
+        <li><span>Margin →</span> espaço externo do elemento (fora do conteúdo).</li>
+        <li><span>Padding →</span> espaço interno, entre o conteúdo e a borda.</li>
+        <li><span>Border →</span> a borda em volta do elemento.</li>
     </ul>
 </section>
    </div>
@@ -99,38 +118,52 @@
 <div class="shorthand">
     <section id="shorthand">
         <h2>Shorthand e exemplos</h2>
-        <p> 1 valor → aplica em todos os lados</p>
+        <p><span>1 valor →</span> aplica em todos os lados</p>
         <p class="valor1">margin: 10px</p>
     
-        <p>2 valores → aplica na vertical e horizontal</p>
+        <p><span>2 valores → </span>aplica na vertical e horizontal</p>
         <p class="valor2">margin: 10px 20px</p>
     
-        <p>3 valores → aplica em baixo, em cima e laterais</p>
+        <p> <span>3 valores → </span>aplica em baixo, em cima e laterais</p>
         <p class="valor3">margin: 10px 20px 30px</p>
     
-        <p>4 valores → aplica em todos os lados (no sentido horário)</p>
+        <p><span>4 valores →</span> aplica em todos os lados (no sentido horário)</p>
         <p class="valor4">margin: 10px 20px 30px 40px;</p>
     
     </section>
     </div>
 
 <div>
-    <section>
-        
-    </section>
-    <h2>Sufixos</h2>
+    <section id="Sufixos">
+        <h2>Sufixos</h2>
     <ul>
-        <li>top → parte de cima</li>
-        <li>bottom → parte de baixo</li>
-        <li>left → esquerda</li>
-        <li>right → direita</li>
-        <li>block → em cima e em baixo</li>
-        <li>inline → laterais(left/right)</li>
+        <li> <span>Top → </span>parte de cima</li>
+        <li><span>Bottom →</span> parte de baixo</li>
+        <li><span>Left →</span> esquerda</li>
+        <li><span>Right → </span>direita</li>
+        <li><span>Block → </span>em cima e em baixo</li>
+        <li><span>Inline → </span>laterais(left/right)</li>
     </ul>
 
-    <h2>box-sizing: border-box</h2>
+    </section>
+    
+    <section id="box-sizing">
+        <h2>Box-sizing: border-box</h2>
     <p>Define a altura e largura da caixa toda, não apenas o conteúdo</p>
+
+</section>
 </div>
+
+<div class="video">
+    <h2>Assistir vídeo do conteúdo:</h2>
+    <nav>
+            
+                <a href="https://www.youtube.com/live/iB6N43xd9Zg?si=D_vIcHsyRNI-Ys-V" target="_blank">Box Model e Display</a>
+                <a href="https://www.youtube.com/live/OFCjNmMJ-vc?si=lh06mD3M0CTVATjp" target="_blank">Cascata, Especifidade e Combinadores</a>
+        
+    </nav>
+</div>
+</main>
 
 </body>
 </html>
